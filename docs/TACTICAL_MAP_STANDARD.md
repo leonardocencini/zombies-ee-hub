@@ -38,3 +38,7 @@ Mystery Box: ? / #e8c66c; Pack-a-Punch: ↑ / #b593e5; Arsenal/Crafting Table: A
 ## Production interface (approved 2026-12-04)
 
 Marker calibration is a development/UAT feature only. Keep it available until the map is explicitly approved. On release, remove the public calibration controls from both guides and future guides, but keep rendering saved coordinate corrections and approved baseline coordinates. Do not clear calibration storage or change existing IDs. Before release, export/incorporate any user-corrected coordinates that should become the shared baseline; browser-local edits cannot be retrieved by the repository. V1.0.15 adds one approximate Pack-a-Punch marker at Holy Falls Church, with the same purple arrow as Terminus; it requires positional confirmation in UAT.
+
+## V1.1.0 release — 2026-12-04
+
+Both maps approved by the user. Public calibration controls removed; existing local corrections are rendered read-only and baseline coordinates and marker IDs are preserved. Terminus and Liberty Falls are now published. Remaining coordinate/coverage limitations still apply: no claim of pixel-verified placement or exhaustive Mystery Box / Arsenal coverage. Browser-local corrections are not automatically incorporated into the shared baseline.
