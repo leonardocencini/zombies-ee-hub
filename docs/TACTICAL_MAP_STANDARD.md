@@ -16,3 +16,21 @@ Approved 2026-12-04; applies to all future guides, starting with Guide 003 (Cita
 ## Terminus V1.0.13 status
 
 74 pins: 19 zones, 9 perk machines including Der Wunderfizz, 3 documented Mystery Box spawn positions (partial), 2 positions of the same Pack-a-Punch machine, 6 documented Arsenal/Crafting Table locations (not proven exhaustive), 35 quest POIs including the 3 buoys. Initial coordinates are approximate. Existing 22 pin IDs and local calibrations are preserved. User acceptance of added categories pending.
+
+## Unified visual grammar (V1.0.14)
+
+Use the existing Liberty Falls style consistently across maps: circular markers with dark outline and dark, bold glyph; highlighted outline on selection. Zone names use dark olive rectangular labels with light text. Individual perk glyph and fill are invariant across maps:
+
+| Perk | Glyph | Fill |
+|---|---|---|
+| Juggernog | J | #e65a54 |
+| Quick Revive | QR | #58a9ed |
+| Stamin-Up | SU | #ebaf46 |
+| Speed Cola | SC | #49b66d |
+| PhD Flopper | P | #a174e6 |
+| Melee Macchiato | MM | #a85bce |
+| Deadshot Daiquiri | DD | #d2c5a9 |
+| Elemental Pop | EP | #e88dbd |
+| Der Wunderfizz | W | #dce2e5 |
+
+Mystery Box: ? / #e8c66c; Pack-a-Punch: ↑ / #b593e5; Arsenal/Crafting Table: A / #79bd84; main-quest POI: E / #83c9e6. Display individual perk symbols in the legend. Keep existing calibration IDs and coordinates stable when restyling. Where zone labels are dense, default their category to hidden; keep user-accessible toggle. V1.0.14 is a visual harmonisation, not a location-coverage expansion; existing location limitations remain.
