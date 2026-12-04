@@ -34,3 +34,7 @@ Use the existing Liberty Falls style consistently across maps: circular markers 
 | Der Wunderfizz | W | #dce2e5 |
 
 Mystery Box: ? / #e8c66c; Pack-a-Punch: ↑ / #b593e5; Arsenal/Crafting Table: A / #79bd84; main-quest POI: E / #83c9e6. Display individual perk symbols in the legend. Keep existing calibration IDs and coordinates stable when restyling. Where zone labels are dense, default their category to hidden; keep user-accessible toggle. V1.0.14 is a visual harmonisation, not a location-coverage expansion; existing location limitations remain.
+
+## Production interface (approved 2026-12-04)
+
+Marker calibration is a development/UAT feature only. Keep it available until the map is explicitly approved. On release, remove the public calibration controls from both guides and future guides, but keep rendering saved coordinate corrections and approved baseline coordinates. Do not clear calibration storage or change existing IDs. Before release, export/incorporate any user-corrected coordinates that should become the shared baseline; browser-local edits cannot be retrieved by the repository. V1.0.15 adds one approximate Pack-a-Punch marker at Holy Falls Church, with the same purple arrow as Terminus; it requires positional confirmation in UAT.
