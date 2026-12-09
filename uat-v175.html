@@ -881,12 +881,17 @@ function showGuardian(main){
  const help=el('p','small','Collezione indipendente: nessun avanzamento della quest spunta automaticamente l\'Intel.');host.append(help);
 }
 function refresh(){const main=read(mainKey),side=read(sideKey);showSwords(main);showBartender(side);showGuardian(main)}
+for(const [id,target,caption] of [['15','cdi-sword-matrix','Apri Sword Intel Matrix →'],['16','cdi-sword-matrix','Apri Sword Intel Matrix →'],['17','cdi-sword-matrix','Apri Sword Intel Matrix →'],['18','cdi-sword-matrix','Apri Sword Intel Matrix →'],['19','cdi-sword-matrix','Apri Sword Intel Matrix →'],['20','cdi-guardian-verification','Apri Guardian Artifact Verification →'],['21','cdi-bartender-tracker','Apri Bartender / Space Race Tracker →']]){
+ const body=root.querySelector('[data-cdi-file="'+id+'"] .cdi-artifact-content');
+ if(body)body.append(action(caption,()=>$(target)?.scrollIntoView({block:'start',behavior:'smooth'})));
+}
+Object.assign(translations,{'Apri Sword Intel Matrix →':'Open Sword Intel Matrix →','Apri Guardian Artifact Verification →':'Open Guardian Artifact Verification →','Apri Bartender / Space Race Tracker →':'Open Bartender / Space Race Tracker →','Tutti gli Intel delle spade risultano raccolti.':'All sword Intel have been collected.'});
 root.querySelectorAll('[data-cdi-side-11]').forEach(x=>x.onclick=jumpSide);
 root.querySelectorAll('[data-cdi-main-step]').forEach(x=>x.onclick=()=>jumpMain(x.dataset.cdiMainStep));
 root.querySelectorAll('[data-cdi-tool-section]').forEach(x=>x.onclick=e=>{e.preventDefault();$(x.dataset.cdiToolSection)?.scrollIntoView({block:'start',behavior:'smooth'})});
 $('cdi-sword-filter').onchange=refresh;
 $('cdi-sword-refresh').onclick=refresh;
-window.addEventListener('cdi-collection-change',refresh);
+window.addEventListener('cdi-collection-change',()=>setTimeout(refresh,0));
 window.addEventListener('cdside-progress',refresh);
 window.addEventListener('storage',e=>{if([permanentKey,mainKey,sideKey].includes(e.key))refresh()});
 window.addEventListener('hashchange',()=>requestAnimationFrame(refresh));
