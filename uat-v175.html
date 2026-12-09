@@ -807,7 +807,7 @@ for(const d of data){
 }
 const title=$('cdi-archive')?.querySelector('h2');if(title)title.textContent='21/21 Intel pubblicati — tutte le categorie';
 function sync(){let items={};try{items=JSON.parse(localStorage.getItem('zombies-ee-hub:citadelle:intel:v1')||'{}').items||{}}catch(e){}for(const d of data){const node=root.querySelector('[data-cdi-artifact-state="'+d[0]+'"]');if(node)node.textContent=items[d[0]]?.found===true?tr('Recuperato'):tr('Da recuperare')}}
-window.addEventListener('cdi-collection-change',sync);window.addEventListener('storage',e=>{if(e.key==='zombies-ee-hub:citadelle:intel:v1')sync()});sync();
+window.addEventListener('cdi-collection-change',()=>setTimeout(sync,0));window.addEventListener('storage',e=>{if(e.key==='zombies-ee-hub:citadelle:intel:v1')sync()});sync();
 })();;(()=>{
 const $=id=>document.getElementById(id),root=$('cdintel'),qroot=$('citadelle'),sideRoot=$('cdside');
 if(!root||!qroot||!sideRoot)return;
