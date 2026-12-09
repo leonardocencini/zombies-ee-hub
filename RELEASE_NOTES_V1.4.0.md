@@ -1,5 +1,7 @@
 # Zombies Case Files — V1.4.0
-## Terminus Side Operations — Final Integration / Release Candidate
+## Terminus Side Operations — Final Release (Approved)
+
+**Release status:** APPROVED / RELEASED on December 9, 2026 (Europe/Rome).
 
 **Baseline:** V1.3.6, UAT approved (7/7, no findings), December 8, 2026.
 
@@ -20,7 +22,10 @@
 ### QA status
 - Static source checks passed: 20 unique dossiers, 52 gameplay screenshot refs, 156 checklist inputs, zero duplicate HTML IDs, valid JavaScript.
 - Previous UAT stages V1.3.1 through V1.3.6 are approved.
-- **V1.4.0 runtime UAT is required**: map deep links, backup/export-import, support filter, persistent progress, IT/EN, mobile & desktop.
+- **V1.4.0 Final Acceptance Test APPROVED: 8/8 checks, no findings — December 9, 2026.**
+- Verified in user acceptance: Terminus DOC 02 published status; Main Quest support flow; per-category dashboard; Next Incomplete Case; dossier-to-Tactical Map marker; underwater and two map levels; backup export/restore without progress loss; independent saves, real screenshots, IT/EN, desktop and mobile.
+- The acceptance baseline is V1.4.0 as published at https://leonardocencini.github.io/zombies-ee-hub/uat-v140.html#terminus-side.
+- Further changes require a new version and separate UAT; the V1.4.0 acceptance is closed.
 
 ### Guardrails
 - Side quests remain optional; progress in the Main Quest and Liberty Falls is intentionally independent.
