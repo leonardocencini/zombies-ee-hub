@@ -1,6 +1,6 @@
 # Zombies Case Files — Intel Archive UI standard
 
-Status: BO6 baseline approved; BO1 extension proposed for UAT V1.9.1d1a. Apply to all future titles and maps. Do not redesign common Intel components per title.
+Status: BO6 baseline and BO1 extension approved 10/12/2026; V1.9.1d1a UAT 13/13. Apply to all future titles and maps. Do not redesign common Intel components per title.
 
 ## Reference implementation
 - Liberty Falls and Terminus: `lfi-board`, `lfi-icon`, `lfi-top`, `lfi-file`, `lfi-type-strip`, `lfi-found`, `lfi-box`, `lfside-procedure`.
