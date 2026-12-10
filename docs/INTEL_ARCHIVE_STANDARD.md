@@ -1,11 +1,11 @@
 # Zombies Case Files — Intel Archive UI standard
 
-Status: BO6 baseline and BO1 extension approved 10/12/2026; V1.9.1d1a UAT 13/13. Apply to all future titles and maps. Do not redesign common Intel components per title.
+Status: BO6 baseline and BO1 extension approved 10/12/2026; V1.9.1d1a UAT 13/13; Kino final integration V1.9.1d5 UAT 23/23, approved 10/12/2026. Apply to all future titles and maps. Do not redesign common Intel components per title.
 
 ## Reference implementation
 - Liberty Falls and Terminus: `lfi-board`, `lfi-icon`, `lfi-top`, `lfi-file`, `lfi-type-strip`, `lfi-found`, `lfi-box`, `lfside-procedure`.
 - Citadelle: same collection dashboard and archive layout.
-- Kino: `uat-v191d1a.html`, `kdtIntelVisuals`, `kdtIntelGraphic`, `kdtIntelVisual`; uses exact Liberty Falls SVG assets and type strips for common categories. CSS copied from BO6 and scoped to Kino.
+- Kino: `uat-v191d1a.html`, `kdtIntelVisuals`, `kdtIntelGraphic`, `kdtIntelVisual`; uses exact Liberty Falls SVG assets and type strips for common categories. CSS copied from BO6 and scoped to Kino. Complete Kino reference: `uat-v191d5.html`, `kdtRecoveryPhases`, `kdtRecoveryPlan`, `renderKdtIntel`.
 
 ## Visual taxonomy
 | Type | Accent | Icon | Evidence strip |
@@ -24,7 +24,7 @@ Environmental Intel is an editorial grouping in BO1: documents and object eviden
 3. Initial bulk registration and independent backup (JSON export/import/reset), inside expandable sections.
 4. Responsive grid of case files: ID and SVG icon, evidence strip, status, title, zone, visible registration checkbox and date, expandable procedure and personal notes. Opening a dossier stays on the same page.
 5. Published procedures: requirements, relevant real gameplay screenshots only, operational steps, spoiler-controlled narrative, related operations and Tactical Map where available. Do not add video links or missing-image placeholders to new content. Do not reuse irrelevant screenshots.
-6. Support tools and Recovery Route when applicable; separate personal permanent archive from match progress. No automatic permanent collection credit from run checklists.
+6. Support tools and Recovery Route when applicable; separate personal permanent archive from match progress. No automatic permanent collection credit from run checklists. Approved Kino implementation: recovery phases cover all archive IDs once, show missing files by default with an optional all-files view, open case files inline, display match tracker/prerequisite status without requiring it to register permanent Intel, and distinguish random destinations or non-identifying reel slots from fixed locations. Phase count and ordering are map-specific; cross-map observations may be collected throughout a match. Tactical Map integration is explicitly planned until the shared map is available.
 
 ## Compatibility
 Preserve map-specific storage keys, item IDs, schema and prior approvals. IT/EN, mobile and desktop, accessibility, scoped styles, and regression UAT required. Use only categories that actually apply to the map. Any future deviations require explicit design review.
