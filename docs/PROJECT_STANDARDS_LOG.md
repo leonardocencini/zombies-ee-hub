@@ -1,0 +1,84 @@
+# Zombies Case Files — Registro standard di progetto
+Versione registro: 1.0 — 10/12/2026
+Stato: baseline consolidata da UAT e decisioni approvate. Repository: leonardocencini/zombies-ee-hub.
+Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni sviluppo; non reinterpretare gli standard approvati. In caso di conflitto prevale l'ultima decisione esplicita di Leonardo. Aggiornare questo registro dopo ogni nuovo standard approvato (non a ogni semplice patch).
+
+## 1. Navigazione e identità — ZCF-STD-01
+- Identità Intelligence Desk / archivio noir: Home, archivio titoli, cartelle delle mappe, fascicolo aperto e documenti di guida. Livelli visivi distinti ma coerenti.
+- Home: soltanto Esplora titoli e Archivio Wonder Weapons; niente scorciatoie a mappe/guide specifiche.
+- Archivio titolo: ricerca, cartelle individuali, nessun raggruppamento DLC nel Black Ops originale; foto e graffetta coerenti, senza doppia cornice.
+- Dossier mappa: sezioni pertinenti al gioco, stato reale (pianificato/UAT/pubblicato), navigazione di ritorno. Non inventare una Main Quest per mappe che non ne hanno una; Dead Ops Arcade trattato separatamente.
+- Non cambiare estetica o struttura consolidata senza esplicita approvazione. Riutilizzare componenti e pattern esistenti.
+
+## 2. Main Quest / Survival — ZCF-STD-02
+- Liberty Falls V1.0.0, Terminus V1.0.11, Citadelle: baseline procedurali di riferimento.
+- Macrostep e sottopassaggi ordinati, checklist, prerequisiti, strategie Solo/Co-op e solver/tracker specifici quando pertinenti.
+- Modalità Supporto Main Quest per operazioni collegate; non duplicare strumenti o imporre side quest facoltative.
+- Per mappe survival senza Main Quest usare Survival Operations (corrente, perk, teletrasporto/Pack-a-Punch, trappole, preparazione), come Kino V1.9.1b1.
+
+## 3. Side Operations — ZCF-STD-03
+- Baseline Liberty Falls V1.3.0, Terminus V1.4.0, Citadelle V1.5.0; Kino V1.9.1c3.
+- Fascicoli numerati indipendenti, categorie, dashboard con avanzamento e contatori, ricerca, filtri, prossimo fascicolo incompleto.
+- Apertura a tendina nella stessa pagina, non nuova pagina per ogni side quest. Procedura, condizioni, ricompensa, screenshot pertinenti, checklist e appunti; solver o tracker solo se utili.
+- Collegamenti con Main Quest/Survival e Tactical Map condivisa; progressi separati e reset/backup circoscritti.
+
+## 4. Intel Archive — ZCF-STD-04
+- Baseline Liberty Falls V1.6.0, Terminus V1.7.0, Citadelle V1.8.0, Kino V1.9.1d1a (13/13 UAT approvati).
+- Riferimento tecnico obbligatorio: docs/INTEL_ARCHIVE_STANDARD.md. Componenti BO6 lfi-board, lfi-icon, lfi-top, lfi-file, lfi-type-strip, lfi-found, lfi-box, lfside-procedure.
+- Audio Logs verde #657e60: onda sonora SVG e Signal File; Documents blu #587b9a: foglio SVG e Archive Copy; Artifacts ocra #9b7840: diamante SVG ed Evidence Tag con barcode. Riutilizzare gli SVG originali, non emoji o nuove icone per gli stessi tipi.
+- Estensioni BO1 approvate: Film Reels #555a48, pellicola e fotogrammi; Classified Locations #4e6670, planimetria. Environmental Intel è raggruppamento editoriale: usare identità Documents/Artifacts quando pertinente.
+- Dashboard, categorie e contatori, ricerca nome/codice/zona, filtri stato e categoria, azzera filtri, prossimo Intel mancante, registrazione iniziale multipla e backup a tendina.
+- Griglia di fascicoli con ID, icona, fascia identificativa, stato, titolo, zona, spunta visibile e data, apertura a tendina, note. Procedure con requisiti, screenshot reali, passi, contesto narrativo/spoiler, collegamenti pertinenti e Tactical Map.
+- Distinguere collezione ufficiale da archivio personale editoriale; BO1 non ha la collezione ufficiale BO6. Progressi permanenti indipendenti dalle singole run; niente attribuzione automatica del ritrovamento permanente da tracker run.
+- Recovery Route dinamica, Support Tools e integrazioni quando pertinenti e pubblicati. Non far passare funzioni pianificate per disponibili.
+
+## 5. Tactical Map — ZCF-STD-05
+- Una Tactical Map condivisa per mappa, non cartine duplicate per ogni archivio. Planimetrie reali, livelli superficie/sotterranei se pertinenti.
+- Zoom, fullscreen, filtri zone/tipo (perk, Mystery Box, Pack-a-Punch ecc.), categoria e fascicolo, nascondi completati; filtro subacqueo ove necessario.
+- Marker coerenti; Intel quadrati, posizioni calibrate, riferimenti variabili/alternativi dichiarati. Distinguere zona indicativa da coordinata precisa.
+- Navigazione bidirezionale fascicolo ↔ marker, evidenziazione e sincronizzazione checklist. Non alterare marker già calibrati senza motivazione.
+
+## 6. Wonder Weapons / Armory — ZCF-STD-06
+- Archivio Classified Armory con identità propria: terminale di ricerca, Blueprint, fascicolo arma, procedure e strumenti dedicati.
+- Navigazione Generale e titoli a tendina con mappe; accessibile anche dal dossier della mappa.
+- Armi condivise (Ray Gun, Ray Gun Mark II) come fascicolo unico, visibile nei titoli/mappe in cui presente. Informazioni generali e sezioni a tendina per titolo con specificità; non creare duplicati.
+- Armi esclusive nel contesto corretto; per Citadelle Bastard Sword padre e quattro spade figlie, Knight Tracker condiviso e sincronizzazione con quest quando previsto.
+- Blueprint editoriali solo come elementi estetici concordati e basati su riferimenti forniti; distinguere da screenshot e dati ufficiali. Guide operative con screenshot reali. Non inventare statistiche o procedure.
+
+## 7. Immagini e fonti — ZCF-STD-07
+- Screenshot reali della versione di gioco corretta e pertinenti all'oggetto/passaggio. Evitare immagini generate nelle procedure, riuso di immagini non pertinenti o duplicati decorativi.
+- Immagine ambientale solo se utile e descritta come tale. Se non disponibile, omettere il riferimento, senza avvisi o segnaposto di screenshot mancanti. Se fallisce il caricamento, nascondere la figura in modo pulito.
+- Conservare crediti e provenienza nel codice/didascalia; ritagli approvati senza perdere il soggetto (es. Kino Uagna, anche nell'ingrandimento). Non riempire il testo di elenchi di fonti inutili.
+- Nuovi contenuti: niente link video, secondo decisione Kino 10/12/2026; non rimuovere retroattivamente link BO6 approvati senza richiesta.
+- Foto di testata/mappe e Blueprint estetici seguono le scelte approvate, separate dalle evidenze operative.
+
+## 8. Persistenza, lingue e compatibilità — ZCF-STD-08
+- IT/EN per navigazione, guide, tracker, filtri, messaggi, etichette; lingua persistente, stessi progressi tra lingue.
+- PC/mobile responsive, leggibilità, navigazione e controlli accessibili.
+- Conservare chiavi localStorage, ID stabili e schema dei salvataggi; separare mappe, Main Quest/Survival, Side, Intel permanente, note Armory. Nessun reset globale involontario.
+- Backup JSON esportabile/importabile con validazione e conferma; reset circoscritto, protezione da dati non validi; nessuna regressione su contenuti approvati.
+
+## 9. Workflow, versioni e handoff — ZCF-STD-09
+- Design Review per nuovo blocco/estetica; sviluppo effettivo sul repository; versione UAT identificabile; checklist formale con OK/KO/Da validare e feedback; approvazione prima del blocco successivo.
+- Correzioni con suffisso progressivo; partire dall'ultimo file UAT approvato, non da index.html obsoleto. Non dichiarare deploy o test browser verificati se non lo sono.
+- Verificare codice, sintassi, salvataggi e regressioni pertinenti; fornire link UAT e commit reale. Segnalare blocchi e cosa resta da verificare.
+- Dopo approvazione di un nuovo standard aggiornare questo registro, il changelog e lo standard tecnico specifico. Dopo approvazione di una release aggiornare l'handoff qui sotto. Non sovrascrivere decisioni precedenti senza traccia.
+
+## 10. Changelog standard
+| Data | Riferimento | Decisione consolidata |
+|---|---|---|
+| 04/12/2026 | Liberty Falls V1.0.0 | Template master, estetica e IT/EN |
+| 07–09/12/2026 | V1.3.0, V1.4.0, V1.5.0 | Side Operations, Supporto Main Quest, mappe condivise e salvataggi |
+| 09/12/2026 | V1.6.0, V1.7.0, V1.8.0 | Intel Archive permanente, identità visuali e Recovery Route |
+| 09–10/12/2026 | V1.8.1–V1.8.4 / Armory | Archivio armi, titoli a tendina, fascicoli condivisi |
+| 10/12/2026 | V1.9.0b | Black Ops Map Archive, undici cartelle |
+| 10/12/2026 | V1.9.1c3 | Side Operations inline, screenshot pertinenti, nessun avviso mancante o link video nuovi |
+| 10/12/2026 | V1.9.1d1a | Intel Standard Alignment 13/13, standard cross-title approvato |
+
+## 11. Handoff attuale — 10/12/2026
+- Ultimo UAT approvato: V1.9.1d1a — Intel Standard Alignment, 13/13. File: uat-v191d1a.html, commit be2fa0075b627d86e805b71f7309aa058893184c.
+- Base approvata: Survival V1.9.1b1, Side V1.9.1c3, Intel Foundation V1.9.1d1a.
+- Prossimo step non ancora sviluppato: V1.9.1d2 — Audio Logs & Film Reels (5 fascicoli: KDT-INT-01–05; procedure, screenshot reali e tracker).
+- Poi V1.9.1d3 Classified Locations, d4 Environmental Intel, d5 Final Integration; quindi Wonder Weapons e Tactical Map.
+- I 13 fascicoli Kino sono un censimento editoriale; le procedure e le sincronizzazioni operative sono ancora da implementare nei rilasci dedicati.
+- All'apertura di una nuova chat: leggere questo file e docs/INTEL_ARCHIVE_STANDARD.md dal repository; verificare l'ultimo UAT e proseguire da lì, senza chiedere nuovamente standard già approvati.
