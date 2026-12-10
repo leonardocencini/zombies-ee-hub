@@ -1,0 +1,30 @@
+# Zombies Case Files — Intel Archive UI standard
+
+Status: BO6 baseline approved; BO1 extension proposed for UAT V1.9.1d1a. Apply to all future titles and maps. Do not redesign common Intel components per title.
+
+## Reference implementation
+- Liberty Falls and Terminus: `lfi-board`, `lfi-icon`, `lfi-top`, `lfi-file`, `lfi-type-strip`, `lfi-found`, `lfi-box`, `lfside-procedure`.
+- Citadelle: same collection dashboard and archive layout.
+- Kino: `uat-v191d1a.html`, `kdtIntelVisuals`, `kdtIntelGraphic`, `kdtIntelVisual`; uses exact Liberty Falls SVG assets and type strips for common categories. CSS copied from BO6 and scoped to Kino.
+
+## Visual taxonomy
+| Type | Accent | Icon | Evidence strip |
+|---|---|---|---|
+| Audio Logs | #657e60 | Original BO6 waveform SVG | SIGNAL FILE, waveform |
+| Documents | #587b9a | Original BO6 document SVG | ARCHIVE COPY, paper lines |
+| Artifacts | #9b7840 | Original BO6 diamond SVG | EVIDENCE TAG, barcode |
+| Film Reels | #555a48 | Film strip SVG | FILM RECORD, frames |
+| Classified Locations | #4e6670 | Floor plan SVG | LOCATION FILE, plan motif |
+
+Environmental Intel is an editorial grouping in BO1: documents and object evidence use their corresponding existing visual type. Do not imply official game categories where none exist. New categories must extend the same icon container, type strip and dossier card pattern.
+
+## Page structure
+1. Map dossier and Intel archive heading; official collection or editorial archive identified explicitly.
+2. Collection dashboard: total progress, category tiles with live counters, search, category/status filters, next missing Intel, clear filters.
+3. Initial bulk registration and independent backup (JSON export/import/reset), inside expandable sections.
+4. Responsive grid of case files: ID and SVG icon, evidence strip, status, title, zone, visible registration checkbox and date, expandable procedure and personal notes. Opening a dossier stays on the same page.
+5. Published procedures: requirements, relevant real gameplay screenshots only, operational steps, spoiler-controlled narrative, related operations and Tactical Map where available. Do not add video links or missing-image placeholders to new content. Do not reuse irrelevant screenshots.
+6. Support tools and Recovery Route when applicable; separate personal permanent archive from match progress. No automatic permanent collection credit from run checklists.
+
+## Compatibility
+Preserve map-specific storage keys, item IDs, schema and prior approvals. IT/EN, mobile and desktop, accessibility, scoped styles, and regression UAT required. Use only categories that actually apply to the map. Any future deviations require explicit design review.
