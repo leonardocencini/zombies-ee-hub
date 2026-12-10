@@ -78,7 +78,7 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 ## 11. Handoff attuale — 10/12/2026
 - Ultimo UAT approvato: V1.9.1d1a — Intel Standard Alignment, 13/13. File: uat-v191d1a.html, commit be2fa0075b627d86e805b71f7309aa058893184c.
 - Base approvata: Survival V1.9.1b1, Side V1.9.1c3, Intel Foundation V1.9.1d1a.
-- Prossimo step non ancora sviluppato: V1.9.1d2 — Audio Logs & Film Reels (5 fascicoli: KDT-INT-01–05; procedure, screenshot reali e tracker).
+- Rilascio in UAT (non ancora approvato): V1.9.1d2 — Audio Logs & Film Reels, file uat-v191d2.html, commit 9805e60f6c94f5fd4fe9fbf73a5a7b73ad5e91e3. Cinque procedure, due screenshot radio e uno del proiettore, Radio Tracker e Film Reel Tracker condivisi con Rocket Launch. Le chiavi esistenti sono conservate, con campo opzionale picked nel salvataggio Side v1; una pellicola riprodotta implica raccolta. Archivio permanente indipendente. Verifiche software effettuate; deploy/browser da validare. Prossimo step dopo approvazione: V1.9.1d3 — Classified Locations.
 - Poi V1.9.1d3 Classified Locations, d4 Environmental Intel, d5 Final Integration; quindi Wonder Weapons e Tactical Map.
-- I 13 fascicoli Kino sono un censimento editoriale; le procedure e le sincronizzazioni operative sono ancora da implementare nei rilasci dedicati.
+- I 13 fascicoli Kino costituiscono un archivio editoriale. La d2 propone 5/13 procedure e 2 tracker condivisi; le restanti procedure e integrazioni attendono i rilasci dedicati. Non considerare d2 approvata fino all'esito UAT.
 - All'apertura di una nuova chat: leggere questo file e docs/INTEL_ARCHIVE_STANDARD.md dal repository; verificare l'ultimo UAT e proseguire da lì, senza chiedere nuovamente standard già approvati.
