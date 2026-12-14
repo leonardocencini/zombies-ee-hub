@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "map": "bo1/five",
+  "geometry": "separate1024-v5",
+  "markers": {
+    "qr": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        174.21,
+        480.67
+      ]
+    },
+    "sc": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        645.1,
+        533.14
+      ]
+    },
+    "dt": {
+      "level": "upper",
+      "zone": "catwalk",
+      "xy": [
+        409.65,
+        649.38
+      ]
+    },
+    "j": {
+      "level": "lower",
+      "zone": "panicdoor",
+      "xy": [
+        509.49,
+        634.47
+      ]
+    },
+    "mk": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        560.9,
+        585.3
+      ]
+    },
+    "box-conf": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        190.6,
+        282.95
+      ]
+    },
+    "box-hall": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        565.37,
+        221.85
+      ]
+    },
+    "box-war": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        486.13,
+        387.42
+      ]
+    },
+    "box-animal": {
+      "level": "labs",
+      "zone": "animal",
+      "xy": [
+        475.22,
+        168.95
+      ]
+    },
+    "box-weapon": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        297.15,
+        538.36
+      ]
+    },
+    "box-research": {
+      "level": "labs",
+      "zone": "research",
+      "xy": [
+        215.23,
+        158.83
+      ]
+    },
+    "power": {
+      "level": "labs",
+      "zone": "power",
+      "xy": [
+        287.46,
+        402.76
+      ]
+    },
+    "lift-top": {
+      "level": "conference",
+      "zone": "elevator",
+      "xy": [
+        606.37,
+        685.78
+      ]
+    },
+    "lift-upper": {
+      "level": "upper",
+      "zone": "lift",
+      "xy": [
+        380,
+        700.63
+      ]
+    },
+    "lift-lower": {
+      "level": "lower",
+      "zone": "cargo",
+      "xy": [
+        74.96,
+        312.46
+      ]
+    },
+    "lift-labs": {
+      "level": "labs",
+      "zone": "lift",
+      "xy": [
+        390.39,
+        709.53
+      ]
+    },
+    "tele-conf": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        378.52,
+        480.94
+      ]
+    },
+    "tele-war": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        256.17,
+        388.6
+      ]
+    },
+    "tele-lab-nw": {
+      "level": "labs",
+      "zone": "hall",
+      "xy": [
+        140.27,
+        79.41
+      ]
+    },
+    "tele-lab-ne": {
+      "level": "labs",
+      "zone": "hall",
+      "xy": [
+        560.35,
+        83.87
+      ]
+    },
+    "tele-lab-west": {
+      "level": "labs",
+      "zone": "hall",
+      "xy": [
+        143.24,
+        604.14
+      ]
+    },
+    "tele-lab-east": {
+      "level": "labs",
+      "zone": "east",
+      "xy": [
+        561.84,
+        446.05
+      ]
+    },
+    "tele-lab-power": {
+      "level": "labs",
+      "zone": "power",
+      "xy": [
+        184.8,
+        374.8
+      ]
+    },
+    "tele-panic": {
+      "level": "panic",
+      "zone": "panic",
+      "xy": [
+        403.69,
+        153.31
+      ]
+    },
+    "defcon-1": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        153.35,
+        440.9
+      ]
+    },
+    "defcon-2": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        579.53,
+        533.89
+      ]
+    },
+    "defcon-3": {
+      "level": "upper",
+      "zone": "catwalk",
+      "xy": [
+        136.21,
+        469.81
+      ]
+    },
+    "defcon-4": {
+      "level": "upper",
+      "zone": "catwalk",
+      "xy": [
+        325.08,
+        106.13
+      ]
+    },
+    "pap": {
+      "level": "panic",
+      "zone": "panic",
+      "xy": [
+        408.16,
+        604.08
+      ]
+    },
+    "trap-qr": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        149.18,
+        371.09
+      ]
+    },
+    "trap-sc": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        601.17,
+        284.26
+      ]
+    },
+    "phone-conf": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        117.59,
+        480.24
+      ]
+    },
+    "phone-labs": {
+      "level": "labs",
+      "zone": "power",
+      "xy": [
+        309.49,
+        332.5
+      ]
+    },
+    "phone-panic": {
+      "level": "panic",
+      "zone": "panic",
+      "xy": [
+        125.04,
+        388
+      ]
+    },
+    "battery-war": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        285.97,
+        357.31
+      ]
+    },
+    "battery-labs": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        236.02,
+        482.42
+      ]
+    },
+    "bonfire": {
+      "level": "panic",
+      "zone": "panic",
+      "xy": [
+        444.67,
+        591.41
+      ]
+    },
+    "int-01": {
+      "level": "lower",
+      "zone": "panicdoor",
+      "xy": [
+        371.09,
+        633.09
+      ]
+    },
+    "int-02a": {
+      "level": "labs",
+      "zone": "hall",
+      "xy": [
+        104.92,
+        340.17
+      ]
+    },
+    "int-02b": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        208.55,
+        518.79
+      ]
+    },
+    "int-03": {
+      "level": "labs",
+      "zone": "animal",
+      "xy": [
+        498.75,
+        227.85
+      ]
+    },
+    "int-04": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        317.27,
+        555.5
+      ]
+    },
+    "int-05": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        263.62,
+        480.24
+      ]
+    },
+    "int-06": {
+      "level": "labs",
+      "zone": "weapon",
+      "xy": [
+        275.54,
+        580.83
+      ]
+    },
+    "int-07": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        120.57,
+        277.73
+      ]
+    },
+    "int-08a": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        648.82,
+        385.02
+      ]
+    },
+    "int-08b": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        378.52,
+        201.88
+      ]
+    },
+    "int-08c": {
+      "level": "conference",
+      "zone": "brief",
+      "xy": [
+        300.59,
+        285
+      ]
+    },
+    "int-08d": {
+      "level": "lower",
+      "zone": "war",
+      "xy": [
+        506.17,
+        270.9
+      ]
+    },
+    "int-09a": {
+      "level": "conference",
+      "zone": "brief",
+      "xy": [
+        342.6,
+        338.09
+      ]
+    },
+    "int-09b": {
+      "level": "labs",
+      "zone": "power",
+      "xy": [
+        331.76,
+        337.7
+      ]
+    },
+    "int-10a": {
+      "level": "conference",
+      "zone": "brief",
+      "xy": [
+        441.6,
+        322.85
+      ]
+    },
+    "int-10b": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        630.94,
+        279.22
+      ]
+    },
+    "int-10c": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        174.96,
+        372.36
+      ]
+    },
+    "int-11": {
+      "level": "lower",
+      "zone": "panicdoor",
+      "xy": [
+        412.66,
+        641.99
+      ]
+    },
+    "int-12a": {
+      "level": "conference",
+      "zone": "hall",
+      "xy": [
+        646.59,
+        193.54
+      ]
+    },
+    "int-12b": {
+      "level": "conference",
+      "zone": "annex",
+      "xy": [
+        112.37,
+        265.07
+      ]
+    },
+    "int-13": {
+      "level": "panic",
+      "zone": "panic",
+      "xy": [
+        555.69,
+        480.24
+      ]
+    }
+  }
+}
