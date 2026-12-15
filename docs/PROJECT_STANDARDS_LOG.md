@@ -10,11 +10,15 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 - Dossier mappa: sezioni pertinenti al gioco, stato reale (pianificato/UAT/pubblicato), navigazione di ritorno. Non inventare una Main Quest per mappe che non ne hanno una; Dead Ops Arcade trattato separatamente.
 - Non cambiare estetica o struttura consolidata senza esplicita approvazione. Riutilizzare componenti e pattern esistenti.
 
+- Road to Moon BO1 (V1.9.4a2 approvata 15/12/2026): barra orizzontale compatta a fine archivio mappe, carta e palette delle cartelle BO1, timbro CLASSIFIED; fascicolo dedicato leggibile con gruppi per mappa/profilo. Riutilizzare il componente approvato, non ripristinare il pannello ingombrante prima delle mappe.
+
 ## 2. Main Quest / Survival — ZCF-STD-02
 - Liberty Falls V1.0.0, Terminus V1.0.11, Citadelle: baseline procedurali di riferimento.
 - Macrostep e sottopassaggi ordinati, checklist, prerequisiti, strategie Solo/Co-op e solver/tracker specifici quando pertinenti.
 - Modalità Supporto Main Quest per operazioni collegate; non duplicare strumenti o imporre side quest facoltative.
 - Per mappe survival senza Main Quest usare Survival Operations (corrente, perk, teletrasporto/Pack-a-Punch, trappole, preparazione), come Kino V1.9.1b1.
+
+- Road to Moon: sincronizzazione dei completamenti Main Quest per il solo profilo selezionato (default Giocatore 1, modificabile/disattivabile), riconciliazione delle checklist salvate, distinzione Solo/Co-op e reset run indipendente dal registro permanente. Non equivale a verifica achievement di gioco. Riferimento COTD V1.9.4a2; estendere a Shangri-La quando disponibile, preservando schema e profili.
 
 ## 3. Side Operations — ZCF-STD-03
 - Baseline Liberty Falls V1.3.0, Terminus V1.4.0, Citadelle V1.5.0; Kino V1.9.1c3.
@@ -136,8 +140,16 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 | 14/12/2026 | Ascension / Cover | Copertina Classified approvata esplicitamente; riferimento Kino e FIVE visualizzato, nessuna nuova regola estetica. |
 
 | 15/12/2026 | Road to Moon / COTD Cover | Approvazione complessiva tracker e copertina; integrazione e upload distinti dall'approvazione. |
+| 15/12/2026 | COTD V1.9.4a2 | Macro-UAT 1 approvata integralmente: solver e tracker allineati, Road to Moon Classified compatto e fascicolo dedicato, sincronizzazione automatica per profilo selezionato e recupero checklist salvate. |
 
 ## 11. Handoff attuale — 15/12/2026
+
+### V1.9.4a2 — Complete Operations APPROVATA — 15/12/2026
+- Esito esplicito Leonardo 12:44 ora italiana: 3/3 APPROVATO (estetica barra Road to Moon, estetica e leggibilità fascicolo aperto, sincronizzazione automatica Main Quest); feedback Nessuno. Con i 19 punti originari e i due punti corretti in a1, Macro-UAT 1 chiusa integralmente, nessun KO residuo.
+- Nuova baseline approvata: uat-v194a2.html, commit 0dda4824c0cc3262708064c470877bf25f5a2151, blob 0fa081f1183f2371febb7fd3150881b0de4920b0, verificato direttamente. Preservare 10 Main (6 Solo), 6 Survival, 8 perk, 2 Side, 8 Intel, solver quadranti e Radio Tracker, copertina approvata, 20 riferimenti visivi Main e tutte le chiavi. Road to Moon: 4 profili, chiave zombies-ee-hub:bo1:road-to-moon:v1 e preferenza cotd-profile:v1; default Giocatore 1, selezionabile/disattivabile, accredito Solo Stand-in / tutti e 10 Ensemble Cast, riconciliazione dei completamenti esistenti, persistenza separata dalla run. Non duplicare registri.
+- Standard approvati: progressione tracker coerente Kino, solver contestuale nel fascicolo 05 con accesso Co-op; Road to Moon come barra cartacea Classified a fine archivio BO1, fascicolo dedicato con gruppi per mappa e profilo, sincronizzazione Main Quest per profilo selezionato. Riusare il componente approvato quando si implementa Shangri-La; nessun accredito indiscriminato agli altri profili.
+- QA a2: 20/20 test logici e DOM simulati, 2 script sintatticamente validi; resa e sincronizzazione approvate dall'utente. Deployment autonomo non confermato (precedente verifica Actions zero run); UAT utente ricevuta. Nessuna promozione index.html. Prossimo macroblocco autorizzato V1.9.4b Tactical Map Complete: planimetrie verificate, marker Main/Survival/Side/Intel, un unico calibratore e JSON, riferimenti grafici FIVE/Ascension approvati. Nessuna micro-UAT ripetitiva; preservare tutto quanto sopra.
+
 
 ### V1.9.4a2 — Road to Moon: estetica e sincronizzazione — 15/12/2026
 - Esito utente a1: APPROVATO grafica/progressione tracker e funzionamento solver quadranti; DA VALIDARE posizione Road to Moon, KO sincronizzazione Main Quest. Feedback: barra orizzontale con carta/colore cartelle e filigrana Classified, registro aperto più leggibile e con palette coerente; tutte le spunte COTD completate senza credito Road to Moon. Non ripetere i 19 punti originari né le due approvazioni a1.
