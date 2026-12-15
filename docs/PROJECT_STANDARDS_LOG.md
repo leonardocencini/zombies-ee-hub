@@ -137,6 +137,10 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 
 ## 11. Handoff attuale — 15/12/2026
 
+### Call of the Dead V1.9.4a — avvio ricerca parallela — 15/12/2026
+- Leonardo autorizza l'avvio della prossima mappa durante attesa Blueprint Ascension. Ordine verificato in bo1Entries: BO1-04 Call of the Dead. Bozza di ricerca in docs/call-of-the-dead/RESEARCH_FOUNDATION.md; nessun nuovo standard grafico, nessuna modifica applicativa, nessun asset generato. Sviluppo separato; futura integrazione dopo Final Acceptance Ascension. V1.9.3c-pre2 deploy 49519446400 confermato build/deploy/report success; browser non collaudato. Ascension resta candidata, non release.
+- Prossimo blocco: Main Quest Solo/Co-op, Survival, Side, Intel; ricerca e validazione delle fonti, riuso renderer approvati. Cover e Blueprint rimangono in sospeso. Non dichiarare V1.9.4a implementata.
+ 
 ### V1.9.3c-pre2 — Ascension Support Tools (candidato, NON approvato) — 15/12/2026
 - Prosecuzione funzionale durante attesa Blueprint. File uat-v193c-pre2.html, blob 37de7a2c642aa2cea51e9e3cceb6ec140179687d, derivato dalla pre. Deployment pre run 49518891936 verificato: build/deploy/report-build-status success.
 - Registro squadra/scorte unico in memoria per navigazione SPA, accessibile dal dossier Armory, dalle due schede equipaggiamento e dalla Main Quest. Una scelta equipaggiamento per giocatore; cambio slot azzera scorte, limiti 0–3, rifornimento manuale Max Ammo, modalità Solo/Co-op 4, reset circoscritto; nessuna persistenza o scrittura nei registri approvati. Capacità di gioco 3 confermata da https://callofdutymaps.com/zombies/ascension/ ; disponibilità BO1 verificata anche su https://callofduty.fandom.com/wiki/Matryoshka_Doll e https://callofduty.fandom.com/wiki/Gersh_Device. Budget Planner Ray Gun/Thundergun riutilizza rayBO1Budget con riserva opzionale PaP e link mappa/quest. Test: 2 script sintatticamente validi, 6 test logici scorte/slot, 9 patch reversibili esattamente, 5 dataset Ascension invariati. Nessun test browser/DOM completo, immagini nuove e screenshot specifici non integrati. Final Acceptance ancora sospesa; index.html invariato.
