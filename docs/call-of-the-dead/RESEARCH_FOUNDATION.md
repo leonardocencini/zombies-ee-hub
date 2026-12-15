@@ -39,3 +39,6 @@ Nave (livelli), faro (livelli), riva/esterni, Stamin-Up e collegamenti. Geometri
 - https://www.hxchector.com/call-of-duty-black-ops-walkthrough/call-of-the-dead/ — confronto storico.
 ## Gate
 Copertina: attendere foto scelta e successiva approvazione grafica; nessuna generazione ora. Screenshot operativi da ispezionare nella versione corretta. Tutti gli standard di AGENTS e docs applicabili. Non sono stati scritti renderer/dataset applicativi, né eseguiti test browser. Questa è la fondazione di ricerca, non una release.
+
+## Road to Moon — requisito trasversale 15/12/2026
+Registro BO1 condiviso richiesto da Leonardo; candidato indipendente uat-v194a-tracker.html. Distinguere Ensemble Cast e Time Travel Will Tell dai completamenti non bloccanti; registrazione personale manuale e backup separati, non sincronizzare automaticamente da spunte di partita. Ricollegare all'archivio BO1 e alle Main Quest pertinenti dopo il merge con Ascension approvata. Copertina originale ricevuta; elaborazione da approvare prima dell'integrazione.
