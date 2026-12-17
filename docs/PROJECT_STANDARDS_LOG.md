@@ -142,7 +142,11 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 | 15/12/2026 | Road to Moon / COTD Cover | Approvazione complessiva tracker e copertina; integrazione e upload distinti dall'approvazione. |
 | 15/12/2026 | COTD V1.9.4a2 | Macro-UAT 1 approvata integralmente: solver e tracker allineati, Road to Moon Classified compatto e fascicolo dedicato, sincronizzazione automatica per profilo selezionato e recupero checklist salvate. |
 
-## 11. Handoff attuale — 15/12/2026
+## 11. Handoff attuale — 17/12/2026
+
+### COTD V1.9.4b — Tavole cartografiche, sezione 09 APPROVATA — 17/12/2026
+- Leonardo approva esplicitamente l'ultima variante («APPROVO QUESTO, facciamo l'ultima szione»). Sezione 09: livello inferiore della seconda metà della nave spezzata, zona Juggernog, compartimenti allagati e sentiero di collegamento. Originale a_highly_detailed_top_down_isometric_ish_orthogr.png; copia locale byte-identica cotd-plan-09-ship-flooded-approved.png, 1446×1087 RGB, SHA-256 7516a0395f27815a1fc08df5281e640d22072f776c62af4d35f9ec1ac9324f5b, verificato sul file. Non rigenerare o sostituire.
+- Conservare esattamente il render approvato: due vasche con passerelle a grata e scale sommerse separate dalla rampa ascendente, detriti di interdizione, vano centrale oscurato e corridoio percorribile con scala discendente verso la vasca grande, container e scale di collegamento, scafo spezzato frastagliato, raccordo a grata danneggiata verso il sentiero delimitato da ghiacciai e rocce. L'immagine finale prevale sulle varianti precedenti. Nessuna integrazione applicativa, calibrazione, upload binario nel repository o deployment eseguiti. Sezioni 02–09 approvate; sezione 01 da confermare e file sezione 03 da identificare come da handoff precedente. Prossimo step: ultima sezione 10, su riferimento fornito da Leonardo, quindi macro-UAT Tactical Map completa. Baseline applicativa invariata V1.9.3c / COTD a2.
 
 ### COTD V1.9.4b — Tavole cartografiche, sezione 08 APPROVATA — 16/12/2026
 - Leonardo approva esplicitamente l'ultima variante il 16/12/2026 alle 12:29 ora italiana («Approvo»). Sezione 08: terzo livello nave, cabina di pilotaggio e corrente. Originale a_highly_detailed_isometric_top_down_digital_map_o.png; copia locale identica cotd-plan-08-ship-floor-3-approved.png, 1254×1254 RGB, SHA-256 a3b18021f2070f280a9306f422bb089710671dc9e66bdc24e5d489ce212743a6, verificato sui byte. Non rigenerare o sostituire.
