@@ -144,6 +144,11 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 
 ## 11. Handoff attuale — 17/12/2026
 
+### COTD V1.9.4b-pre — dieci asset caricati, due conferme aperte — 17/12/2026
+- Commit upload `d4625d0fcf59bf15c7b2f26718b29f0deec540bd`: sezioni 09/10 e candidate 01/03 presenti in assets. Tutti i dieci blob Git SHA-1 coincidono con le copie locali; otto definitivi, due candidate. Il caricamento non equivale ad approvazione grafica delle candidate 01/03.
+- Candidato tecnico `uat-v194b-pre.html` aggiornato al commit `764ab3835c279ddc4a4e714e9f4eefd256fa9e0c`, blob `ec442507700b4f71c076925479c2091b90336913`: puntamenti ai dieci path effettivi, anteprima candidate 01/03 visibile con stato esplicito, conferma/riposizionamento/import calibrazione bloccati su queste due tavole. 66 marker totali, 14 inizialmente sulle candidate, sintassi script e riferimenti statici a zone/fascicoli/step validati. Nessun cambiamento ai render o ai progressi. Verifica browser e deployment ancora non disponibili (URL Pages non accessibile dalla sessione, nessun workflow restituito per commit upload). Prossimo step: conferma esplicita candidate 01/03, abilitazione calibrazione completa e verifica UAT browser.
+
+
 ### COTD V1.9.4b-pre — verifica upload parziale — 17/12/2026
 - Upload utente confermato dal commit `09bf9a9fe5df02b0bcee02f324641b534091e91c` (Add files via upload): sezioni 02, 04, 05, 06, 07, 08 presenti in `assets/`; tutti i sei blob Git SHA-1 coincidono con quelli calcolati sui PNG approvati locali. Path delle sezioni 09 e 10 ancora 404, non presenti nel commit di upload. Sezioni 01 e 03 ancora da confermare/identificare, non promosse. Nessuna modifica applicativa o calibrazione effettuata in questo passaggio. Prossimo step: completare upload 09/10, risolvere 01/03, verificare deployment e browser prima della consegna macro-UAT. Candidato `uat-v194b-pre.html` invariato.
 
