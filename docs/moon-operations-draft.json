@@ -1,0 +1,703 @@
+{
+  "version": 1,
+  "map": "bo1/moon",
+  "status": "editorial-draft-not-uat",
+  "baseline": "V1.9.5",
+  "rows": {
+    "main": [
+      [
+        "01",
+        "Preparazione e corrente",
+        "Preparation and power",
+        "Area 51 / Receiving Bay / MPD",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "In Solo puoi raggiungere Cryogenic Slumber Party; per il finale BO1 forma una squadra online di almeno due giocatori e verifica che un membro abbia Ensemble Cast e Time Travel Will Tell. Per prudenza usa come host il profilo con entrambe le credenziali e verifica il Vril Device di Richtofen.",
+            "Solo can reach Cryogenic Slumber Party; for the BO1 ending assemble at least two online players and check that one has Ensemble Cast and Time Travel Will Tell. Prefer that player as host and verify Richtofen's Vril Device."
+          ],
+          [
+            "Viaggia dall'Area 51 al Receiving Bay, indossa la P.E.S., apri uno dei tunnel e attiva la corrente nella sala MPD.",
+            "Travel from Area 51 to Receiving Bay, take a P.E.S., open a tunnel route and switch on power in the MPD room."
+          ],
+          [
+            "Ottieni Wave Gun per la prima metà. Conserva un portatore di Gersh Device e uno di Q.E.D. per il finale; recupera l'Hacker nei laboratori.",
+            "Obtain the Wave Gun for part one. For the ending reserve one Gersh Device carrier and one Q.E.D. carrier; locate the Hacker in the labs."
+          ]
+        ]
+      ],
+      [
+        "02",
+        "Samantha Says — attivazione",
+        "Samantha Says — activation",
+        "Receiving Bay / exterior",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "Raggiungi i quattro computer all'esterno, lato Olympia. Memorizza i colori associati alle postazioni: rosso, verde, blu, giallo.",
+            "Reach the four exterior computers on the Olympia side. Note the colours assigned to the terminals: red, green, blue, yellow."
+          ],
+          [
+            "Riproduci ogni sequenza dopo che appare, fino alla conferma verde. Se sbagli, ripeti la sequenza del gioco; non usare un codice fisso.",
+            "Replay each displayed sequence until the green confirmation. On error repeat the game's sequence; there is no fixed solution."
+          ]
+        ]
+      ],
+      [
+        "03",
+        "Pannelli Hacker",
+        "Hacker panels",
+        "Laboratories",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "Al piano intermedio, manometti uno dei quattro interruttori sulla parete per 500 punti. Individua subito i quattro pannelli illuminati tra gli otto possibili dei laboratori.",
+            "On the middle floor hack one of the four wall switches for 500 points. Immediately locate the four lit panels among the eight possible lab positions."
+          ],
+          [
+            "Manometti tutti e quattro nel tempo limite di 60 secondi. Attiva i quattro interruttori della parete finché il gioco conferma l'apertura dell'interfaccia MPD.",
+            "Hack all four before the 60-second limit. Interact with the four wall switches until the MPD interface opens."
+          ]
+        ]
+      ],
+      [
+        "04",
+        "Escavatore Pi e sfera",
+        "Excavator Pi and sphere",
+        "Tunnel 6 / Receiving Bay",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "Lascia che Pi perfori Tunnel 6: per la quest questa breccia è indispensabile. Non confonderla con Omicron o Epsilon.",
+            "Allow Pi to breach Tunnel 6: this breach is necessary for the quest. Do not confuse it with Omicron or Epsilon."
+          ],
+          [
+            "Rientra con l'Hacker e arresta Pi dal terminale attivo al Receiving Bay. Indossa la P.E.S. prima di percorrere il tunnel depressurizzato; individua la sfera vicino all'M16.",
+            "Return with the Hacker and retract Pi at its active Receiving Bay panel. Equip the P.E.S. before traversing the depressurised tunnel; locate the sphere near the M16."
+          ]
+        ]
+      ],
+      [
+        "05",
+        "Percorso della Vril Sphere",
+        "Vril Sphere route",
+        "Receiving Bay / Tunnel 11 / MPD",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "Fai avanzare la sfera con colpi o interazioni di gioco; seguila fino all'antenna del Receiving Bay.",
+            "Advance the sphere with in-game hits and follow it to the Receiving Bay satellite dish."
+          ],
+          [
+            "Sull'antenna usa la Wave Gun combinata. Segui la sfera verso Tunnel 11; libera il tratto vicino al soffitto presso Stamin-Up con un'esplosione di gioco, se necessario.",
+            "Use the combined Wave Gun on the dish. Follow the sphere into Tunnel 11; free it near the ceiling by Stamin-Up with an in-game explosion if needed."
+          ],
+          [
+            "Accompagnala alla sede frontale della piramide.",
+            "Guide it into the pyramid's front socket."
+          ]
+        ]
+      ],
+      [
+        "06",
+        "Primo tubo e Cryogenic Slumber Party",
+        "First tube and Cryogenic Slumber Party",
+        "MPD",
+        "Cryogenic Slumber Party",
+        "Cryogenic Slumber Party",
+        [
+          [
+            "Riempire il tubo emerso vicino alla piramide con 25 anime, confermando visivamente il suo riempimento.",
+            "Fill the tube beside the pyramid with 25 souls, checking its visual fill state."
+          ],
+          [
+            "Aziona la leva nella sala MPD per aprire la piramide. Verifica il traguardo e il bonus Death Machine temporaneo; in Solo termina qui.",
+            "Operate the MPD room lever to open the pyramid. Check the milestone and temporary Death Machine reward; stop here in Solo."
+          ]
+        ]
+      ],
+      [
+        "07",
+        "Piastre esagonali",
+        "Hexagonal plates",
+        "Area 51 / Receiving Bay",
+        "Big Bang Theory",
+        "Big Bang Theory",
+        [
+          [
+            "In Co-op recupera le piastre accanto al teletrasporto di Area 51: falle cadere con un'esplosione di gioco e usa un Gersh Device per portarle sul teletrasporto.",
+            "In Co-op retrieve the plates beside Area 51's teleporter: dislodge them with an in-game explosion and use a Gersh Device to bring them onto the pad."
+          ],
+          [
+            "Al Receiving Bay usa un Q.E.D. sulle piastre presso Quick Revive e controlla che siano trasferite ai supporti del computer.",
+            "At Receiving Bay use a Q.E.D. on the plates near Quick Revive and verify that they move to the computer brackets."
+          ]
+        ]
+      ],
+      [
+        "08",
+        "Cavo e Vril Device",
+        "Cable and Vril Device",
+        "Laboratories / Receiving Bay",
+        "Big Bang Theory",
+        "Big Bang Theory",
+        [
+          [
+            "Cerca il cavo curvo nei laboratori, controllando anche i possibili punti vicino al teletrasporto esterno e ai terminali del Receiving Bay.",
+            "Locate the curved cable in the labs, also checking possible spots near the outdoor teleporter and Receiving Bay terminals."
+          ],
+          [
+            "Collega piastre, cavo e Vril Device al computer; fai interagire Richtofen fino alla conferma del dialogo e recupera il dispositivo caricato.",
+            "Connect the plates, cable and Vril Device at the computer; have Richtofen interact until the dialogue confirms success and retrieve the charged device."
+          ]
+        ]
+      ],
+      [
+        "09",
+        "Quattro tubi e scambio",
+        "Four tubes and soul swap",
+        "MPD",
+        "Big Bang Theory",
+        "Big Bang Theory",
+        [
+          [
+            "Completa il riempimento dei quattro tubi della piramide: 25 anime ciascuno, 100 in totale. Registra ogni tubo separatamente.",
+            "Fill the four pyramid tubes: 25 souls each, 100 total. Track each tube separately."
+          ],
+          [
+            "Con tutti i tubi pieni, Richtofen inserisce il Vril Device. Conferma lo scambio di anime e la ricompensa personale di otto perk.",
+            "With all tubes full, Richtofen inserts the Vril Device. Confirm the soul swap and his personal eight-perk reward."
+          ]
+        ]
+      ],
+      [
+        "10",
+        "Tre sequenze e Big Bang Theory",
+        "Three sequences and Big Bang Theory",
+        "Receiving Bay / MPD",
+        "Big Bang Theory",
+        "Big Bang Theory",
+        [
+          [
+            "Ripeti Samantha Says per tre serie, partendo da tre, quattro e cinque colori rispettivamente; conferma l'emersione dei tre razzi.",
+            "Repeat Samantha Says for three series beginning with three, four and five colours respectively; confirm all three rockets emerge."
+          ],
+          [
+            "Un Q.E.D. sulla sede della sfera presso la piramide la sposta ai computer; lì lancia un Gersh Device vicino alla sfera.",
+            "A Q.E.D. at the pyramid sphere socket moves it to the computers; throw a Gersh Device beside the sphere there."
+          ],
+          [
+            "Attendi il dialogo e la conclusione della sequenza; controlla Big Bang Theory e la ricompensa degli otto perk per il resto della squadra.",
+            "Wait for the dialogue and final sequence; check Big Bang Theory and the eight-perk reward for the remaining team."
+          ]
+        ]
+      ]
+    ],
+    "survival": [
+      [
+        "area51",
+        "No Man's Land e teletrasporto",
+        "No Man's Land and teleportation",
+        "Area 51 / Exterior",
+        "Survival",
+        "Survival",
+        [
+          [
+            "L'inizio è sulla Terra, senza round attivi; ripara verso il teletrasporto prima che la pressione degli zombie aumenti troppo. Juggernog o Speed Cola sono già disponibili.",
+            "The match opens on Earth without active rounds; retreat to the teleporter before zombie pressure becomes excessive. Juggernog or Speed Cola is already available."
+          ],
+          [
+            "Torna all'Area 51 dal teletrasporto esterno ai laboratori. Coordina la squadra e controlla a ogni visita il cambio tra J e SC.",
+            "Return to Area 51 through the outdoor lab teleporter. Coordinate the team and check the J/SC change on each visit."
+          ]
+        ]
+      ],
+      [
+        "power",
+        "Corrente e ossigeno",
+        "Power and oxygen",
+        "Receiving Bay / Power Room",
+        "Survival",
+        "Survival",
+        [
+          [
+            "Indossa una P.E.S. gratuita all'arrivo. Apri Tunnel 6 o Tunnel 11 e prosegui alla sala MPD.",
+            "Equip a free P.E.S. on arrival. Open Tunnel 6 or Tunnel 11 and reach the MPD room."
+          ],
+          [
+            "Attiva la corrente. Gli ambienti chiusi integri recuperano aria e gravità; l'esterno e le sezioni depressurizzate necessitano ancora della tuta.",
+            "Switch on power. Intact interiors regain air and gravity; outdoor or depressurised areas still need the suit."
+          ]
+        ]
+      ],
+      [
+        "hacker",
+        "Hacker e gestione del rischio",
+        "Hacker and risk management",
+        "Laboratories",
+        "Survival",
+        "Survival",
+        [
+          [
+            "Controlla i sei possibili punti Hacker nei tre piani. Hacker e P.E.S. occupano lo stesso slot: pianifica il cambio prima di uscire in zona priva d'aria.",
+            "Check the six possible Hacker locations across the three floors. Hacker and P.E.S. share a slot; plan swaps before entering an airless zone."
+          ],
+          [
+            "Usa l'Hacker per terminali, porte, Mystery Box e oggetti compatibili. Conserva i punti necessari e non rompere i vetri senza pianificare la depressurizzazione.",
+            "Use the Hacker for terminals, doors, Mystery Box and compatible objects. Reserve the required points and avoid breaking windows without planning for depressurisation."
+          ]
+        ]
+      ],
+      [
+        "excavators",
+        "Escavatori — Pi, Omicron, Epsilon",
+        "Excavators — Pi, Omicron, Epsilon",
+        "Receiving Bay / Tunnel 6 / Tunnel 11 / Bio-Dome",
+        "Survival",
+        "Survival",
+        [
+          [
+            "Ascolta l'annuncio e identifica la zona: Pi = Tunnel 6, Omicron = Tunnel 11, Epsilon = Bio-Dome.",
+            "Listen for the announcement and identify the area: Pi = Tunnel 6, Omicron = Tunnel 11, Epsilon = Bio-Dome."
+          ],
+          [
+            "Per prevenire la breccia usa l'Hacker sul terminale illuminato nel Receiving Bay entro il limite; per la Main Quest lascia invece che Pi perfori prima Tunnel 6.",
+            "To prevent a breach hack the lit terminal at Receiving Bay before the deadline; for the main quest instead allow Pi to breach Tunnel 6 first."
+          ],
+          [
+            "Dopo una breccia l'aria non torna anche quando l'escavatore viene ritirato; verifica percorsi e tute.",
+            "After a breach air does not return even after retraction; check routes and suits."
+          ]
+        ]
+      ],
+      [
+        "perks",
+        "Perk e Mystery Box",
+        "Perks and Mystery Box",
+        "Map-wide",
+        "Survival",
+        "Survival",
+        [
+          [
+            "Otto perk disponibili. J e SC condividono la posizione Area 51; QR nel Receiving Bay, SU in Tunnel 11, DT e DD nei laboratori, PhD nel Bio-Dome, MK all'esterno presso il teletrasporto.",
+            "Eight perks are available. J and SC share the Area 51 position; QR in Receiving Bay, SU in Tunnel 11, DT and DD in the labs, PhD in Bio-Dome, MK outdoors by the teleporter."
+          ],
+          [
+            "Mystery Box 950 punti, quattro punti possibili: Receiving Bay, MPD, teletrasporto esterno e Bio-Dome; Receiving Bay non è una posizione iniziale.",
+            "Mystery Box costs 950 points, four possible spots: Receiving Bay, MPD, outdoor teleporter and Bio-Dome; Receiving Bay is not an initial spot."
+          ]
+        ]
+      ],
+      [
+        "pap",
+        "Pack-a-Punch e equipaggiamento",
+        "Pack-a-Punch and equipment",
+        "Area 51",
+        "Survival",
+        "Survival",
+        [
+          [
+            "Il Pack-a-Punch è nella gabbia dell'Area 51 e costa 5.000 punti. Approfitta delle finestre di accesso per upgrade e ritorno.",
+            "Pack-a-Punch is in the Area 51 cage and costs 5,000 points. Use access windows for upgrades and returning."
+          ],
+          [
+            "Usa Mule Kick se vuoi tre armi; evita le piattaforme del Bio-Dome senza controllare l'atterraggio. Mantieni distanza dall'Astronaut Zombie, che può sottrarre perk e teletrasportarti.",
+            "Use Mule Kick if you want three weapons; avoid Bio-Dome pads without checking landing. Keep distance from the Astronaut Zombie, which can remove a perk and teleport you."
+          ]
+        ]
+      ]
+    ],
+    "side": [
+      [
+        "01",
+        "Coming Home",
+        "Coming Home",
+        "Receiving Bay / Tunnel 6 / Tunnel 11",
+        "Musica",
+        "Music",
+        [
+          [
+            "Attiva l'orsacchiotto con casco sulle casse sotto il Receiving Bay, il secondo nell'airlock tra Tunnel 6 e MPD, il terzo nella parete presso Stamin-Up.",
+            "Interact with the helmeted bears on crates below Receiving Bay, in the Tunnel 6–MPD airlock, and in the wall by Stamin-Up."
+          ],
+          [
+            "Con il terzo parte Coming Home.",
+            "The third starts Coming Home."
+          ]
+        ]
+      ],
+      [
+        "02",
+        "Terminali musicali",
+        "Music terminals",
+        "Laboratories / Tunnel 11",
+        "Musica",
+        "Music",
+        [
+          [
+            "Interagisci con il terminale verso il Bio-Dome (Re-Damned), quello di Tunnel 11 presso l'uscita MPD (Coming Home 8-bit) e quello dei laboratori inferiori (Pareidolia 8-bit).",
+            "Interact with the terminal toward Bio-Dome (Re-Damned), the one by the Tunnel 11 MPD exit (Coming Home 8-bit) and the one in the lower labs (Pareidolia 8-bit)."
+          ],
+          [
+            "Sono brani locali e non fanno avanzare la quest.",
+            "These tracks are local and do not advance the quest."
+          ]
+        ]
+      ],
+      [
+        "03",
+        "One Giant Leap / Nightmare",
+        "One Giant Leap / Nightmare",
+        "Receiving Bay",
+        "Sfide",
+        "Challenges",
+        [
+          [
+            "In Co-op, lascia che Pi e Omicron blocchino i due tunnel mentre un giocatore è sul lato Receiving Bay e gli altri dall'altra parte.",
+            "In Co-op let Pi and Omicron block both tunnels while one player is on the Receiving Bay side and the others across."
+          ],
+          [
+            "Il giocatore intrappolato deve essere eliminato in partita e tornare al round seguente grazie ai compagni. Verifica achievement e brano Nightmare; è facoltativo e comporta perdita di risorse della run.",
+            "The trapped player must be eliminated in-game and respawn next round through teammates. Check the achievement and Nightmare; optional and costs run resources."
+          ]
+        ]
+      ],
+      [
+        "04",
+        "Perks in Spaaaaace",
+        "Perks in Spaaaaace",
+        "Map-wide",
+        "Sfide",
+        "Challenges",
+        [
+          [
+            "Acquista tutti gli otto perk durante la stessa partita, compresi J e SC in due diverse visite all'Area 51.",
+            "Purchase all eight perks during one match, including J and SC on different Area 51 visits."
+          ],
+          [
+            "Rimuovi con l'Hacker un perk già acquistato per ottenere il rimborso e liberare uno slot. Registra acquisti storici, non perk contemporaneamente posseduti.",
+            "Hack an owned perk for a refund and to free a slot. Track purchase history, not simultaneous possession."
+          ]
+        ]
+      ],
+      [
+        "05",
+        "Fully Armed and Operational",
+        "Fully Armed and Operational",
+        "Area 51",
+        "Sfide",
+        "Challenges",
+        [
+          [
+            "Compra Mule Kick, ottieni tre armi e potenziale tutte all'Area 51. Verifica di possederle contemporaneamente.",
+            "Buy Mule Kick, obtain three weapons and upgrade all three in Area 51. Confirm simultaneous possession."
+          ]
+        ]
+      ],
+      [
+        "06",
+        "Ground Control / One Small Hack",
+        "Ground Control / One Small Hack",
+        "Receiving Bay / Laboratories",
+        "Sfide",
+        "Challenges",
+        [
+          [
+            "Esegui una manomissione qualsiasi con l'Hacker per One Small Hack for a Man.",
+            "Complete any hack for One Small Hack for a Man."
+          ],
+          [
+            "Per Ground Control, impedisci ognuna delle tre brecce nella stessa partita. Non contare il ritiro dopo la perforazione; usa il registro Survival condiviso.",
+            "For Ground Control prevent each of the three breaches in the same match. Retraction after breach does not count; use the shared Survival register."
+          ]
+        ]
+      ]
+    ],
+    "intel": [
+      [
+        "R01",
+        "Radio presso la roccia",
+        "Boulder radio",
+        "Receiving Bay / Exterior",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Cerca la radio accanto al masso dalla parte opposta dei computer Samantha Says e interagisci.",
+            "Find the radio beside the boulder opposite the Samantha Says terminals and interact."
+          ]
+        ]
+      ],
+      [
+        "R02",
+        "Radio sulla tubazione",
+        "Pipe radio",
+        "Tunnel 6",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Dopo l'MPL, cerca la radio in alto sul tubo; serve bassa gravità e P.E.S. in assenza d'aria.",
+            "Past the MPL, look for the radio high on the pipe; low gravity and P.E.S. in vacuum are required."
+          ]
+        ]
+      ],
+      [
+        "R03",
+        "Radio oltre il vetro",
+        "Window radio",
+        "Laboratories",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "A destra entrando dalla sala corrente, individua la radio oltre la finestra vicino a Double Tap. Equipaggia prima la P.E.S.; rompere il vetro depressurizza.",
+            "On the right entering from power, locate the radio beyond the window near Double Tap. Equip P.E.S. first; breaking the glass depressurises the area."
+          ]
+        ]
+      ],
+      [
+        "R04",
+        "Radio sospesa alla gru",
+        "Crane radio",
+        "Exterior / Mule Kick",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "All'esterno verso Mule Kick, cerca la radio sospesa in alto alla gru; raggiungila con un salto in bassa gravità.",
+            "Outdoors toward Mule Kick, find the radio suspended high on the crane; reach it with a low-gravity jump."
+          ]
+        ]
+      ],
+      [
+        "R05",
+        "Radio in Bio-Dome",
+        "Bio-Dome radio",
+        "Bio-Dome",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Cerca il supporto rialzato verso il centro della serra; usa una piattaforma per raggiungerlo e ascolta il messaggio.",
+            "Find the elevated support near the dome centre; use a launch pad to reach it and listen."
+          ]
+        ]
+      ],
+      [
+        "B01",
+        "Alimentazione della piramide",
+        "Pyramid power",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 1; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 1; only one is available at a time."
+          ]
+        ],
+        [
+          "Groph e Schuster scoprono sperimentalmente come alimentare il dispositivo MPD.",
+          "Groph and Schuster experimentally discover how the MPD receives power."
+        ]
+      ],
+      [
+        "B02",
+        "Ordini da Eagle's Nest",
+        "Orders from Eagle's Nest",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 2; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 2; only one is available at a time."
+          ]
+        ],
+        [
+          "Richtofen ordina di proseguire il riempimento nonostante le obiezioni di Groph.",
+          "Richtofen orders the filling process to continue despite Groph's objections."
+        ]
+      ],
+      [
+        "B03",
+        "Protocollo 935",
+        "Protocol 935",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 3; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 3; only one is available at a time."
+          ]
+        ],
+        [
+          "Il dispositivo è pronto; Richtofen annuncia la fase successiva del suo piano.",
+          "The device is ready; Richtofen announces the next phase of his plan."
+        ]
+      ],
+      [
+        "B04",
+        "Intrusione nella base",
+        "Base intruder",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 4; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 4; only one is available at a time."
+          ]
+        ],
+        [
+          "L'allarme precede l'ingresso di Samantha nella piramide.",
+          "The alarm precedes Samantha entering the pyramid."
+        ]
+      ],
+      [
+        "B05",
+        "Ricerca di Maxis",
+        "Search for Maxis",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 5; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 5; only one is available at a time."
+          ]
+        ],
+        [
+          "Richtofen incarica Groph di rintracciare Maxis per intervenire sulla situazione.",
+          "Richtofen tasks Groph with finding Maxis to address the situation."
+        ]
+      ],
+      [
+        "B06",
+        "Interfaccia del M.P.D.",
+        "M.P.D. interface",
+        "Laboratories / random reel locations",
+        "audio",
+        "Audio Logs",
+        [
+          [
+            "Raccogli la bobina disponibile e riproducila nel lettore del secondo piano dei laboratori. Ascolta e registra la bobina 6; soltanto una è disponibile alla volta.",
+            "Collect the available reel and play it on the second-floor lab machine. Listen to and register reel 6; only one is available at a time."
+          ]
+        ],
+        [
+          "L'ultima registrazione descrive gli eventi dopo il tentativo di controllare l'interfaccia.",
+          "The final recording describes events after the attempt to control the interface."
+        ]
+      ]
+    ]
+  },
+  "milestones": {
+    "cryogenic": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "bigBang": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "requiredRoadKeys": [
+      "ensemble",
+      "time-travel"
+    ],
+    "soloMilestone": "cryogenic",
+    "minimumFullOnlinePlayers": 2
+  },
+  "reelSpawnCandidates": [
+    "MPD desk opposite power",
+    "Power conduits",
+    "Power/labs airlock",
+    "Tunnel 11 first room desk",
+    "Tunnel 11 final room box",
+    "Tunnel 11 final room window computers",
+    "Tunnel 11 computers opposite MPD door",
+    "Tunnel 6 fourth window",
+    "Receiving Bay quest computer",
+    "Receiving Bay box rack",
+    "First Hacker desk in labs"
+  ],
+  "recoveryPhases": [
+    [
+      "Receiving Bay",
+      [
+        "R01"
+      ]
+    ],
+    [
+      "Tunnel 6",
+      [
+        "R02"
+      ]
+    ],
+    [
+      "Laboratories and exterior",
+      [
+        "R03",
+        "R04"
+      ]
+    ],
+    [
+      "Bio-Dome",
+      [
+        "R05"
+      ]
+    ],
+    [
+      "Sequential audio reels",
+      [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06"
+      ]
+    ]
+  ],
+  "sourceUrls": [
+    "https://zfrr.me/hub/moon-easter-egg/",
+    "https://www.callofdutyzombies.com/easteregg/guides/call_of_duty_black_ops_zombies/453_main-easter-eggs/moon/samantha-says-r21/",
+    "https://codzmwiki.com/guides/bo1-moon",
+    "https://zfrr.me/hub/moon/",
+    "https://zfrr.me/hub/moon-hacker/",
+    "https://zfrr.me/hub/moon-hacker-and-excavators/",
+    "https://zfrr.me/hub/moon-area-51/",
+    "https://zfrr.me/hub/moon-secrets/",
+    "https://zfrr.me/hub/moon-achievements/",
+    "https://www.uagna.it/videogiochi/posizione-radio-zombi-moon-14563",
+    "https://www.callofdutyzombies.com/terminal/intel/black-ops/moon/radios-r60/",
+    "https://www.callofdutyzombies.com/terminal/intel/black-ops/moon/audio-reels-r61/"
+  ],
+  "openPoints": [
+    "Cover user supplied, Classified variant awaiting explicit approval; not integrated.",
+    "Real BO1 evidence screenshots still require inspection. Mixed BO3 screenshots are not permitted.",
+    "Verify second-phase host/Richtofen qualification nuances and independent sync for two milestones before UAT.",
+    "Verify radio recording-to-location correspondence; do not attach a lore summary to the wrong radio.",
+    "Individual survival perk specifications and Hacker price table, side prerequisites/rewards, tracker implementation, complete UI integration and tests still pending.",
+    "No planimetry, marker coordinates or Armory publication in this draft."
+  ]
+}
