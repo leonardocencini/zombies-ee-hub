@@ -34,3 +34,8 @@ Environmental Intel is an editorial grouping in BO1: documents and object eviden
 
 ## Compatibility
 Preserve map-specific storage keys, item IDs, schema and prior approvals. IT/EN, mobile and desktop, accessibility, scoped styles, and regression UAT required. Use only categories that actually apply to the map. Any future deviations require explicit design review.
+
+
+## Moon — final editorial reference (BO1-06, V1.9.6)
+
+Accepted by Leonardo on 28/12/2026, following Complete Operations V1.9.6a1, Tactical Map V1.9.6b1 and Classified Armory V1.9.6c. Production reference: `index.html` at commit d9bed40d032ab85c0547d80791c2f2626199ecf4; approved UAT `uat-v196c.html`. Moon has 11 approved editorial Intel case files; keep the existing map-specific archive, IDs, permanence, recovery route, contextual spoiler styling and Tactical Map cross-references. The shared map contains 84 calibrated markers across four plans (all categories); Intel-specific references are an existing subset, not an additional marker count. The final release did not change Intel data or storage. Existing screenshot coverage was accepted by the user; no claim of exhaustive visual evidence or independent full mobile/EN/regression re-test. Refer to the current Project Standards Log handoff for verification evidence and continuation.
