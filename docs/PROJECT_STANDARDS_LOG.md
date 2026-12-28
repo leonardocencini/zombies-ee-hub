@@ -146,7 +146,18 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 
 | 21/12/2026 | Shangri-La V1.9.5b / tavola 02 | Seconda e ultima tavola cartografica approvata; entrambe le immagini consolidate; integrazione e UAT b ancora da eseguire. |
 
+| 28/12/2026 | Moon V1.9.6 | UAT c integralmente approvato; Final Release pubblicata, 6/6 documenti, 84 marker, 4 tavole, 4/4 Armory e 20/20 generale; deploy verificato. |
+
 ## 11. Handoff attuale — 28/12/2026
+
+### Moon V1.9.6 — Final Release approvata e pubblicata — 28/12/2026
+- Leonardo ha approvato integralmente la baseline V1.9.6c e autorizzato direttamente la Final Release («of facciamo final release approvato tutto»), senza ulteriori UAT. Tutti i quattro fascicoli Armory e le due tavole Blueprint fornite dall'utente sono approvati.
+- Promossa `uat-v196c.html` (commit ad20062d3a445bcd2ea98a4695745b0dc587dd5f) a `index.html` V1.9.6, commit d9bed40d032ab85c0547d80791c2f2626199ecf4, blob c8a6ad4eb27c2dca1e8cf59a2e69b97c425d9db7. Modifiche soltanto editoriali a versione, stati e contatori approvati IT/EN. Due script sintatticamente validi; 84 ID unici (4/11/49/20), dati marker/planimetrie/Operations/Armory e riferimenti alle chiavi storage invariati. Nessun reset, nessuna nuova funzionalità, nessuna nuova tavola o punto. Calibratore assente dalla baseline c.
+- Moon 6/6 documenti approvati: Main Quest 10 step, Survival 6 fascicoli, Side 6 fascicoli, Intel 11 fascicoli editoriali, Tactical Map 4 tavole e 84 marker, Armory 4/4 (Ray Gun, Wave Gun/Zap Gun Dual Wield, Gersch Device, Q.E.D.). Registro generale Armory 20/20 fascicoli unici approvati; 6/11 voci BO1 complete (sei mappe originali, ancora da sviluppare le quattro rimasterizzate WaW e Dead Ops Arcade). Road to Moon e progressi preservati.
+- GitHub Pages run 52272815387 completed/success; HTTP 200 e hash Git dell'HTML live corrispondente al blob di release. Browser desktop produzione verificato: titolo V1.9.6, copertina, 6/6 documenti e stati APPROVED, cambio IT/EN sulle etichette finali, registro Moon 4/4, Armory generale 20/20, Tactical Map 84 riferimenti e quattro livelli. Limite osservato: nella versione inglese la dicitura dinamica «Fascicoli disponibili» sulle quattro card Operations resta in italiano (ereditata dalla baseline; nessun intervento non richiesto). Non ripetuti integralmente test mobile, EN e regressione funzionale estesa; nessun nuovo screenshot operativo rispetto a c. Approvazione utente completa registrata, separata dai controlli indipendenti eseguiti.
+- Produzione: https://leonardocencini.github.io/zombies-ee-hub/#bo1/map/moon. Nuova baseline di sviluppo `index.html` V1.9.6; mantenere immutati i contenuti precedenti e riprendere la prossima voce BO1 secondo workflow Accelerated Map Development (Nacht der Untoten, versione BO1). Non reinterpretare gli standard; leggere AGENTS.md e i due registri, ricavare componenti da baseline approvata. Nessun lavoro della mappa seguente ancora avviato.
+
+
 
 ### Moon V1.9.6c — Classified Armory UAT — 28/12/2026
 - V1.9.6b1 approvata da Leonardo con “ok successivo”; baseline confermata (84 marker, 4 tavole, calibratore rimosso; commit 1f76efd9c000c92b4102f4d55244c1dd282a80e8).
