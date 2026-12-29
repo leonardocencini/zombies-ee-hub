@@ -148,7 +148,14 @@ Questo registro è la fonte di continuità tra chat. Leggerlo prima di ogni svil
 
 | 28/12/2026 | Moon V1.9.6 | UAT c integralmente approvato; Final Release pubblicata, 6/6 documenti, 84 marker, 4 tavole, 4/4 Armory e 20/20 generale; deploy verificato. |
 
-## 11. Handoff attuale — 28/12/2026
+## 11. Handoff attuale — 29/12/2026
+
+### Nacht der Untoten BO1 V1.9.7b — tavola 02 piano superiore in revisione — 29/12/2026
+- Leonardo fornisce la planimetria del piano superiore e chiede l'adattamento allo stile precedente, poi «Riprova». Fonte utente `image(20261228-110636).webp`, Library libfile_6bb143196ef08191bef2fe221123bc91, 507×587, SHA-256 72d5a548537d886e72ad5df2837bf07051e9a8f19a6a34ca3c4aad6037118eff. Riferimento grafico visualizzato direttamente: `assets/nacht-plan-01-lower-approved.webp`, blob 2f875aaeab523d09cd7f4f3c5c29d2ce5dbac724, verificato sul file locale.
+- Adattamento editoriale non giocabile della fonte fornita: vista zenitale, cemento usurato, macerie, luci calde e sfondo blu petrolio, senza marker. Anteprima mostrata in chat: `generated_images/exec-ad737483-0e19-4fcc-af09-d728e3793038.png`, 1165×1350, SHA-256 dad35e6cf4a42ad4f7d423075cecd7dde738c503bdad23c5a340c2f380aaee7c. Geometria orientativa da validare, soprattutto varchi, collegamenti e particolari; in attesa di approvazione esplicita, nessun asset applicativo pubblicato.
+- Baseline approvata `uat-v197a.html` recuperata dal repository, blob ab4e09f30c1120111b38e1c00a50683fdc29b169; piano inferiore già approvato. Dopo convalida della tavola superiore, consolidare le due tavole, integrare marker e calibratore unico in V1.9.7b. Nessuna modifica applicativa, nessun candidato b o nuovo deployment applicativo. Produzione V1.9.6 non modificata.
+
+
 
 ### Nacht der Untoten BO1 V1.9.7b — tavola 01 approvata — 28/12/2026
 - Leonardo approva esplicitamente la tavola del piano inferiore («Approvo»), senza correzioni. Consolidata dopo approvazione, senza modifiche grafiche o ridimensionamento: `assets/nacht-plan-01-lower-approved.webp`, 1407×1118, 444226 byte, blob 2f875aaeab523d09cd7f4f3c5c29d2ce5dbac724; conversione WebP dell'anteprima PNG SHA-256 e415be37afd1e9c87a68afa422bc6128c114674920d4f29b20c3560f2fb4350b, riferimento originale Library libfile_d009e25ea1dc81918913701406bde9ec. Cartografia editoriale orientativa: geometria e resa accettate dall'utente, non certificazione metrica. Nessun marker integrato o calibrato.
